@@ -1,9 +1,10 @@
 # Hi, I'm Flavius Ivașca
 
-Full stack developer from Timișoara, Romania. I've been in software engineering since 2008.
+I'm a Romanian full stack developer, born in 1986 and living in Timișoara. I've been in software engineering since 2008.
 
 [LinkedIn](https://www.linkedin.com/in/ivascaflavius) · [ivascaflavius@gmail.com](mailto:ivascaflavius@gmail.com)
 
+- **Education:** MSc in Software Engineering (2010) and BSc in Computer Science (2008), both from the [West University of Timișoara](https://www.uvt.ro/en/)
 - **Interests:** travel, photography, software engineering, technology, space exploration, history
 - **Languages:** Romanian (native), English (near-native), French (basic)
 
