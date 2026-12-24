@@ -4,8 +4,8 @@ I'm a Romanian full stack developer, born in 1986 and living in Timișoara. I've
 
 [LinkedIn](https://www.linkedin.com/in/ivascaflavius) · [ivascaflavius@gmail.com](mailto:ivascaflavius@gmail.com)
 
-- **Education:** MSc in Software Engineering (2010) and BSc in Computer Science (2008), both from the [West University of Timișoara](https://www.uvt.ro/en/)
-- **Interests:** travel, photography, software engineering, technology, space exploration, history
+- **Education:** MSc in Software Engineering (2010) and BSc in Computer Science (2008), both from the [West University of Timișoara](https://uvt.ro/)
+- **Interests:** travel, photography, listening to music, software engineering, technology, space exploration, history
 - **Languages:** Romanian (native), English (near-native), French (basic)
 
 ## Ideas I've built with AI
