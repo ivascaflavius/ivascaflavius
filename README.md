@@ -46,15 +46,16 @@ These are app and game ideas of mine, expanded and prototyped using AI. They all
   <tr>
     <td width="50%" valign="top">
       <a href="https://ivascaflavius.github.io/offbeat/"><img src="https://ivascaflavius.github.io/offbeat/art/cover.png" alt="Offbeat" width="100%"></a>
+      <br><b><a href="https://ivascaflavius.github.io/offbeat/">Offbeat</a></b> · <a href="https://github.com/ivascaflavius/offbeat">code</a>
+      <br>Learn to make music, from a first beat to a finished track, then take it to GarageBand or FL Studio.
     </td>
     <td width="50%" valign="top">
-      <b><a href="https://ivascaflavius.github.io/offbeat/">Offbeat</a></b> · <a href="https://github.com/ivascaflavius/offbeat">code</a>
-      <br>Learn to make music, from a first beat to a finished track, then take it to GarageBand or FL Studio.
+      <a href="https://ivascaflavius.github.io/drawntier/"><img src="https://ivascaflavius.github.io/drawntier/art/cover.png" alt="Drawntier" width="100%"></a>
+      <br><b><a href="https://ivascaflavius.github.io/drawntier/">Drawntier</a></b> · <a href="https://github.com/ivascaflavius/drawntier">code</a>
+      <br>Draw a country's outline from memory and see how close you came.
     </td>
   </tr>
 </table>
-
-- **[Borderline](https://ivascaflavius.github.io/border-line/)** · [code](https://github.com/ivascaflavius/border-line): draw a country's outline from memory and see how close you got.
 
 ### Games
 
@@ -83,10 +84,19 @@ These are app and game ideas of mine, expanded and prototyped using AI. They all
       <br>The classic snake game in a garden at night, with a new daily garden to share.
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ivascaflavius.github.io/sunset-chase/"><img src="https://ivascaflavius.github.io/sunset-chase/art/cover.png" alt="Sunset Chase" width="100%"></a>
+      <br><b><a href="https://ivascaflavius.github.io/sunset-chase/">Sunset Chase</a></b> · <a href="https://github.com/ivascaflavius/sunset-chase">code</a>
+      <br>A synthwave drive to the ocean, where your speed holds the sun up.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://ivascaflavius.github.io/tap-the-ghost/"><img src="https://ivascaflavius.github.io/tap-the-ghost/art/cover.png" alt="Tap the Ghost" width="100%"></a>
+      <br><b><a href="https://ivascaflavius.github.io/tap-the-ghost/">Tap the Ghost</a></b> · <a href="https://github.com/ivascaflavius/tap-the-ghost">code</a>
+      <br>A haunted manor arcade game, remade from an Android game I published in 2012.
+    </td>
+  </tr>
 </table>
-
-- **[Sunset Chase](https://ivascaflavius.github.io/sunset-chase/)** · [code](https://github.com/ivascaflavius/sunset-chase): a synthwave drive to the ocean, where your speed holds the sun up.
-- **[Tap the Ghost](https://ivascaflavius.github.io/tap-the-ghost/)** · [code](https://github.com/ivascaflavius/tap-the-ghost): a haunted manor arcade game, remade from an Android game I published in 2012.
 
 ### Small classics
 
