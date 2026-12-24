@@ -98,10 +98,4 @@ These are app and game ideas of mine, expanded and prototyped using AI. They all
   </tr>
 </table>
 
-### Small classics
-
-Simpler, smaller builds of familiar games.
-
-- **[Tic-Tac-Toe](https://ivascaflavius.github.io/tic-tac-toe/)** · [code](https://github.com/ivascaflavius/tic-tac-toe): on graph paper or a chalkboard, against the computer or a friend.
-- **[PipePuzzle](https://ivascaflavius.github.io/pipes/)** · [code](https://github.com/ivascaflavius/pipes): rotate the tiles to connect the pipes from start to end.
-- **[Memory](https://ivascaflavius.github.io/memory/)** · [code](https://github.com/ivascaflavius/memory): flip the cards, find the pairs and beat your best time.
+**Being built: [Table for One](https://ivascaflavius.github.io/table-for-one/)** · [code](https://github.com/ivascaflavius/table-for-one): eight quiet games for one, at an old café table. A solo companion to Dozen Duels.
