@@ -96,6 +96,13 @@ These are app and game ideas of mine, expanded and prototyped using AI. They all
       <br>A haunted manor arcade game, remade from an Android game I published in 2012.
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ivascaflavius.github.io/table-for-one/"><img src="https://ivascaflavius.github.io/table-for-one/art/cover.png" alt="Table for One" width="100%"></a>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://ivascaflavius.github.io/table-for-one/">Table for One</a></b> · <a href="https://github.com/ivascaflavius/table-for-one">code</a>
+      <br>Eight quiet games for one, at a marble table in an old café that fills up as you play. The solo companion to Dozen Duels.
+    </td>
+  </tr>
 </table>
-
-**Being built: [Table for One](https://ivascaflavius.github.io/table-for-one/)** · [code](https://github.com/ivascaflavius/table-for-one): eight quiet games for one, at an old café table. A solo companion to Dozen Duels.
