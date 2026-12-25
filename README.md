@@ -89,7 +89,11 @@ These are app and game ideas of mine, expanded and prototyped using AI. They all
       <br><b><a href="https://ivascaflavius.github.io/table-for-one/">Table for One</a></b> · <a href="https://github.com/ivascaflavius/table-for-one">code</a>
       <br>Eight quiet games for one, at a marble table in an old café that fills up as you play. The solo companion to Dozen Duels.
     </td>
-    <td width="50%"></td>
+    <td width="50%" valign="top">
+      <a href="https://ivascaflavius.github.io/ghinda/"><img src="https://ivascaflavius.github.io/ghinda/art/share.jpg" alt="Ghindă" width="100%"></a>
+      <br><b><a href="https://ivascaflavius.github.io/ghinda/">Ghindă</a></b> · <a href="https://github.com/ivascaflavius/ghinda">code</a>
+      <br>Transylvanian card games with the traditional William Tell pack, against opponents who each play, and talk, their own way. In Romanian.
+    </td>
   </tr>
 </table>
 
